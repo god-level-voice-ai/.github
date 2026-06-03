@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pipecat-ai[silero,openai,twilio]
+websockets
+python-dotenv
+soundfile
+edge-tts
