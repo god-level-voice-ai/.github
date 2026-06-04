@@ -1,7 +1,7 @@
-fastapi
-uvicorn
-pipecat-ai[silero,openai,twilio]
-websockets
-python-dotenv
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+websockets>=14.0
+pipecat-ai[silero,openai,twilio]==0.0.47
+python-dotenv>=1.0.1
 soundfile
-edge-tts
+kokoro>=0.9.2
